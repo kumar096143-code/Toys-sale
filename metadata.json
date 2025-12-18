@@ -1,0 +1,8 @@
+{
+  "name": "Toyland Adventure Store",
+  "description": "A vibrant, AI-powered e-commerce experience for toys featuring an intelligent Toy Advisor powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
